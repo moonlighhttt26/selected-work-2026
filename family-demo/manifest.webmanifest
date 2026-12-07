@@ -1,0 +1,1 @@
+{"name": "Ваш дом начинается здесь — Анна и Максим", "short_name": "Наш дом", "start_url": "./", "display": "standalone", "background_color": "#fffaf0", "theme_color": "#fffaf0", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml"}]}
